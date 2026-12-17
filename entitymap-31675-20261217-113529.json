@@ -1,0 +1,543 @@
+{
+    "version": "1.0",
+    "schema": "https://entitymap.org/spec/v1.0",
+    "verificationStatus": "self-declared",
+    "publisher": {
+        "name": "My Outreach",
+        "url": "https://www.my-outreach.com"
+    },
+    "generated": "2026-12-17T11:35:29Z",
+    "entities": [
+        {
+            "entityId": "e_001",
+            "@type": "Organization",
+            "name": "MyOutreach",
+            "alternateName": "MyOutreach",
+            "description": "MyOutreach is a SaaS-focused B2B demand generation agency that delivers content campaigns, executive events, and outsourced sales development for fast-moving B2B tech companies. The agency offers a unified team covering brand, content, ABM, and events, positioning itself as a one-stop demand gen shop for SaaS marketers. MyOutreach operates on a performance-based model where clients pay only for qualified leads and confirmed event attendees that meet pre-agreed criteria.",
+            "relations": [],
+            "hasChunks": [
+                {
+                    "chunkId": "c_001",
+                    "text": "MyOutreach is your one-stop demand gen shop built specifically for SaaS companies. You only pay for the qualified leads you receive. We guide you through the entire nurture process and treat our clients like family. Trusted by leading SaaS marketers, we're invested in your long-term success.",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.95,
+                    "contentType": "definition"
+                },
+                {
+                    "chunkId": "c_002",
+                    "text": "One team runs brand, content, ABM and events, so you brief once instead of re-briefing four vendors every quarter.",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.88,
+                    "contentType": "evidence"
+                },
+                {
+                    "chunkId": "c_003",
+                    "text": "You pay for leads that meet the criteria we agreed and delegates who show. If a campaign underperforms, that's our problem before it's yours.",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.90,
+                    "contentType": "evidence"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        },
+        {
+            "entityId": "e_002",
+            "@type": "Service",
+            "name": "Content Syndication",
+            "description": "Content Syndication is a demand generation service offered by My Outreach that distributes a client's content assets — including whitepapers, eBooks, and webinars — through a network of 50+ trusted third-party publications to reach verified B2B decision-makers matching a defined ICP. My Outreach operates with a 0.7% lead rejection rate, applying four layers of validation including email verification, data enrichment, intent signal analysis, and human review before delivering leads. The service covers EMEA, NORAM, APAC, and LATAM with access to 189M+ contacts across 122 industries, and every lead carries an auditable consent trail. Leads that fail to meet agreed criteria are replaced or refunded.",
+            "sameAs": "https://en.wikipedia.org/wiki/Web_syndication",
+            "relations": [
+                {
+                    "predicate": "PRODUCED_BY",
+                    "targetName": "MyOutreach",
+                    "targetId": "e_001"
+                }
+            ],
+            "hasChunks": [
+                {
+                    "chunkId": "c_004",
+                    "text": "We take your best assets, whitepapers, eBooks, case studies, webinars, and reports and distribute them to a handpicked audience from 50+ publications that matches your ideal customer profile.",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.92,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_005",
+                    "text": "''...they were responsive, organised, and truly understood the importance of delivering quality leads. Thanks to their efforts, the pilot met and exceeded our expectations, generating meaningful traction. I highly recommend MyOutreach for anyone considering a content syndication program.''",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.80,
+                    "contentType": "evidence",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_010",
+                    "text": "Every lead passes email verification, data enrichment, intent signal analysis and human review before it lands with you.",
+                    "sourceUrl": "https://www.my-outreach.com/content-syndication",
+                    "pageTitle": "Content Syndication Services for B2B Lead Generation",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:45Z",
+                    "relevanceScore": 0.95,
+                    "contentType": "procedure",
+                    "audienceType": "general"
+                },
+                {
+                    "chunkId": "c_011",
+                    "text": "Our lead rejection rate is 0.7%, and we publish it. Every lead passes four layers of validation, including human review.",
+                    "sourceUrl": "https://www.my-outreach.com/content-syndication",
+                    "pageTitle": "Content Syndication Services for B2B Lead Generation",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:45Z",
+                    "relevanceScore": 0.97,
+                    "contentType": "statistic",
+                    "audienceType": "general"
+                },
+                {
+                    "chunkId": "c_012",
+                    "text": "Every lead is opted in. Every record carries a consent trail showing where it came from, what the contact engaged with, and when. The trail is auditable on request.",
+                    "sourceUrl": "https://www.my-outreach.com/content-syndication",
+                    "pageTitle": "Content Syndication Services for B2B Lead Generation",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:45Z",
+                    "relevanceScore": 0.93,
+                    "contentType": "evidence",
+                    "audienceType": "general"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        },
+        {
+            "entityId": "e_003",
+            "@type": "Service",
+            "name": "Outsourced SDR",
+            "alternateName": "Outsourced Sales Development Representative",
+            "description": "Outsourced SDR is a sales development service offered by My Outreach that provides SaaS companies with a dedicated team of Sales Development Representatives managing every stage of the lead generation process, from targeted prospecting to qualifying leads. The service covers cold calling, outbound outreach, and personalised messaging aligned to the client's Ideal Customer Profile. My Outreach continuously refines outreach strategy using performance data and passes qualified opportunities — including MQLs, SQLs, and booked appointments — directly to the client's sales team.",
+            "sameAs": "https://en.wikipedia.org/wiki/Sales_development#SDR_outreach",
+            "relations": [
+                {
+                    "predicate": "PRODUCED_BY",
+                    "targetName": "MyOutreach",
+                    "targetId": "e_001"
+                }
+            ],
+            "hasChunks": [
+                {
+                    "chunkId": "c_006",
+                    "text": "Get a team of SDRs who live and breathe your ICP and messaging. We can give your sales team full-cycle support including: prospecting, qualification and appointment setting.",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.90,
+                    "contentType": "definition"
+                },
+                {
+                    "chunkId": "c_013",
+                    "text": "Our experienced SDRs manage every stage of the lead generation process, from targeted prospecting to engaging and qualifying leads.",
+                    "sourceUrl": "https://www.my-outreach.com/outsourced-sdr",
+                    "pageTitle": "Outsourced SDR Team for B2B Companies",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:07Z",
+                    "relevanceScore": 0.95,
+                    "contentType": "definition"
+                },
+                {
+                    "chunkId": "c_014",
+                    "text": "Our SDR team engages potential leads through cold calling and outbound channels, using personalised messaging that resonates with your ICP.",
+                    "sourceUrl": "https://www.my-outreach.com/outsourced-sdr",
+                    "pageTitle": "Outsourced SDR Team for B2B Companies",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:07Z",
+                    "relevanceScore": 0.90,
+                    "contentType": "procedure"
+                },
+                {
+                    "chunkId": "c_015",
+                    "text": "We specialize in delivering MQLs (Marketing Qualified Leads), SQLs (Sales Qualified Leads), and booked appointments. Our team focuses on identifying and engaging high-potential prospects that align with your business goals, providing comprehensive lead generation solutions.",
+                    "sourceUrl": "https://www.my-outreach.com/outsourced-sdr",
+                    "pageTitle": "Outsourced SDR Team for B2B Companies",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:07Z",
+                    "relevanceScore": 0.92,
+                    "contentType": "definition"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        },
+        {
+            "entityId": "e_004",
+            "@type": "Service",
+            "name": "Executive Roundtables",
+            "description": "Executive Roundtables is an in-person event service offered by My Outreach that designs and delivers exclusive, small-format roundtable gatherings for senior B2B decision-makers across APAC, EMEA, and the Americas. My Outreach manages every aspect from venue, catering, and travel coordination to on-site logistics, skilled moderation, and professional photography. The service guarantees attendance from qualified delegates aligned to the client's Ideal Customer Profile, and includes replacements or refunds if the agreed number of attendees is not delivered. Event formats include C-level roundtables, working lunches, executive retreats, and fully customisable bespoke experiences.",
+            "relations": [
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "Delegate Acquisition",
+                    "targetId": "e_007"
+                },
+                {
+                    "predicate": "PRODUCED_BY",
+                    "targetName": "MyOutreach",
+                    "targetId": "e_001"
+                }
+            ],
+            "hasChunks": [
+                {
+                    "chunkId": "c_007",
+                    "text": "We design and deliver exclusive, in-person roundtables for your best-fit accounts, whether you just need delegate acquisition and promotion, or full event management with logistics, setup and moderation.",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.90,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_020",
+                    "text": "Invite-only dinners or half-day sessions where 10-15 C-suite execs from your target accounts sit down together. Your brand facilitates the conversation, no pitch, just access.",
+                    "sourceUrl": "https://www.my-outreach.com/b2b-event-marketing-services",
+                    "pageTitle": "B2B Event Marketing Services | Delegate Acquisition for SaaS | MyOutreach",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:20Z",
+                    "relevanceScore": 0.88,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_027",
+                    "text": "One of the biggest challenges in event marketing is reaching and securing the correct attendees. This is why we take a proactive and targeted approach to delegate acquisition. Our team promotes your event through personalised outreach campaigns tailored to your Ideal Customer Profile.",
+                    "sourceUrl": "https://www.my-outreach.com/executive-roundtables",
+                    "pageTitle": "Host Executive Roundtables With Guaranteed Attendance",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:36:52Z",
+                    "relevanceScore": 0.88,
+                    "contentType": "procedure",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_028",
+                    "text": "We understand the importance of your Sales and Marketing teams meeting with qualified prospects - that's why we guarantee attendance. In the unlikely event that we don't deliver an agreed-upon number of qualified delegates, we'll either replace them or refund the cost associated with those seats.",
+                    "sourceUrl": "https://www.my-outreach.com/executive-roundtables",
+                    "pageTitle": "Host Executive Roundtables With Guaranteed Attendance",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:36:52Z",
+                    "relevanceScore": 0.95,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_029",
+                    "text": "Executive roundtable events are designed to deliver measurable results, both in terms of relationship building and pipeline growth. Even though they don't produce instant conversions, they create high trust environments that move prospects further along the buyer journey.",
+                    "sourceUrl": "https://www.my-outreach.com/executive-roundtables",
+                    "pageTitle": "Host Executive Roundtables With Guaranteed Attendance",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:36:52Z",
+                    "relevanceScore": 0.90,
+                    "contentType": "evidence",
+                    "audienceType": "executive"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        },
+        {
+            "entityId": "e_005",
+            "@type": "Methodology",
+            "name": "SaaS Lead Generation",
+            "description": "SaaS Lead Generation is the core demand generation methodology practised by My Outreach, specifically designed for fast-moving B2B SaaS companies navigating complex sales cycles with multiple decision-makers. My Outreach distinguishes this practice by its performance-based model — clients pay only for leads that meet pre-agreed qualification criteria — and by integrating content syndication, virtual events, executive roundtables, outsourced SDR, and B2B email marketing under a single team.",
+            "sameAs": "https://en.wikipedia.org/wiki/Lead_generation",
+            "relations": [
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "Content Syndication",
+                    "targetId": "e_002"
+                },
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "Outsourced SDR",
+                    "targetId": "e_003"
+                },
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "Executive Roundtables",
+                    "targetId": "e_004"
+                },
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "B2B Email Marketing",
+                    "targetId": "e_008"
+                },
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "Virtual Event Production",
+                    "targetId": "e_009"
+                }
+            ],
+            "hasChunks": [
+                {
+                    "chunkId": "c_008",
+                    "text": "We put your SaaS brand in front of the buyers you want to reach, through content campaigns and executive events with guaranteed attendance.",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.88,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_009",
+                    "text": "We work with fast-moving B2B tech businesses across a wide range of sub-verticals, all of which share a common need for high-quality, sales-ready opportunities - often involving complex sales cycles and multiple decision-makers.",
+                    "sourceUrl": "https://www.my-outreach.com",
+                    "pageTitle": "MyOutreach - SaaS Lead Generation Agency",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:34:11Z",
+                    "relevanceScore": 0.85,
+                    "contentType": "evidence",
+                    "audienceType": "executive"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        },
+        {
+            "entityId": "e_007",
+            "@type": "Service",
+            "name": "Delegate Acquisition",
+            "description": "Delegate Acquisition is a standalone attendee recruitment service offered by My Outreach for clients who are already running their own events and need qualified, verified participants. My Outreach uses intent-led targeting, seniority qualification, and a 3-point verification process — combining AI screening, intent signal analysis, and manual human review — to recruit and confirm the right decision-makers. Leads are enriched with firmographic data and delivered report-ready for CRM import, with no-shows never billed.",
+            "relations": [
+                {
+                    "predicate": "PRODUCED_BY",
+                    "targetName": "MyOutreach",
+                    "targetId": "e_001"
+                }
+            ],
+            "hasChunks": [
+                {
+                    "chunkId": "c_019",
+                    "text": "Or if you'd rather plan your event on your own, we can handle delegate acquisition only, recruiting and confirming the right people for a program you're already running.",
+                    "sourceUrl": "https://www.my-outreach.com/b2b-event-marketing-services",
+                    "pageTitle": "B2B Event Marketing Services | Delegate Acquisition for SaaS | MyOutreach",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:20Z",
+                    "relevanceScore": 0.90,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_030",
+                    "text": "Delegate acquisition is the process of sourcing, qualifying, and confirming senior attendees for B2B events, typically executive roundtables, private dinners, and invite-only sessions.",
+                    "sourceUrl": "https://www.my-outreach.com/delegate-acquisition",
+                    "pageTitle": "Delegate Acquisition Services | Guaranteed Executive Attendees",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:37:11Z",
+                    "relevanceScore": 0.98,
+                    "contentType": "definition",
+                    "audienceType": "general"
+                },
+                {
+                    "chunkId": "c_031",
+                    "text": "Yes, it may not be possible to guarantee 100% of the attendees will be from the TAL, but MyOutreach can absolutely source some delegates from the TAL.",
+                    "sourceUrl": "https://www.my-outreach.com/delegate-acquisition",
+                    "pageTitle": "Delegate Acquisition Services | Guaranteed Executive Attendees",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:37:11Z",
+                    "relevanceScore": 0.82,
+                    "contentType": "evidence",
+                    "audienceType": "executive"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        },
+        {
+            "entityId": "e_006",
+            "@type": "Service",
+            "name": "B2B Event Marketing Services",
+            "alternateName": "Event Marketing",
+            "description": "B2B Event Marketing Services is a suite of event-led demand generation services offered by My Outreach, covering everything from venue and logistics to delegate acquisition, outreach, moderation, and lead reporting. My Outreach supports multiple formats including executive roundtables, virtual events, golf days, sports hospitality, webinars, and custom in-person experiences. Every attendee is confirmed before billing, and no-shows are never charged. The service is designed for SaaS and IT companies with complex sales cycles who need a specialist partner for audience acquisition and lead verification.",
+            "sameAs": "https://en.wikipedia.org/wiki/Event_management",
+            "relations": [
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "Executive Roundtables",
+                    "targetId": "e_004"
+                },
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "Delegate Acquisition",
+                    "targetId": "e_007"
+                },
+                {
+                    "predicate": "INCLUDES",
+                    "targetName": "Virtual Event Production",
+                    "targetId": "e_009"
+                },
+                {
+                    "predicate": "PRODUCED_BY",
+                    "targetName": "MyOutreach",
+                    "targetId": "e_001"
+                }
+            ],
+            "hasChunks": [
+                {
+                    "chunkId": "c_016",
+                    "text": "MyOutreach can help with virtual events (live, simu-live, on-demand), executive roundtables, breakfast and lunch briefings, golf days, yacht days, and custom in-person formats. We also offer standalone delegate acquisition for events you're already running and need qualified attendee recruitment han...",
+                    "sourceUrl": "https://www.my-outreach.com/b2b-event-marketing-services",
+                    "pageTitle": "B2B Event Marketing Services | Delegate Acquisition for SaaS | MyOutreach",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:20Z",
+                    "relevanceScore": 0.95,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_017",
+                    "text": "We use intent-led targeting to identify decision-makers who are actively exploring solutions in your category. Delegates are qualified by seniority and role before outreach, confirmed before billing, and reminded through to the event date. No-shows are never charged. For virtual events, we guarantee...",
+                    "sourceUrl": "https://www.my-outreach.com/b2b-event-marketing-services",
+                    "pageTitle": "B2B Event Marketing Services | Delegate Acquisition for SaaS | MyOutreach",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:20Z",
+                    "relevanceScore": 0.93,
+                    "contentType": "procedure",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_018",
+                    "text": "Every attendee contact goes through our 3-point verification: AI screening, intent signal analysis, and manual human review. Leads are enriched with firmographic data, matched to your ICP and target account list, and delivered in a full report ready for your CRM. If a lead doesn't meet your agreed c...",
+                    "sourceUrl": "https://www.my-outreach.com/b2b-event-marketing-services",
+                    "pageTitle": "B2B Event Marketing Services | Delegate Acquisition for SaaS | MyOutreach",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:20Z",
+                    "relevanceScore": 0.91,
+                    "contentType": "procedure",
+                    "audienceType": "technical"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        },
+        {
+            "entityId": "e_008",
+            "@type": "Service",
+            "name": "B2B Email Marketing",
+            "alternateName": "Promotional Email Services",
+            "description": "B2B Email Marketing is a targeted email campaign service offered by My Outreach that uses proprietary B2B contact databases, intent data, and ICP-aligned audience segmentation to deliver promotional messages directly to relevant decision-makers. My Outreach builds campaign audiences enriched with job titles, firmographics, and tech stacks, and times outreach using third-party and proprietary intent signals based on keyword trends, content consumption, and buyer journey behaviour. Campaigns are designed to capture high-intent leads, with performance tracked via open rates, click-through rates, and conversion rates. All data is sourced and managed in line with GDPR compliance standards.",
+            "sameAs": "https://en.wikipedia.org/wiki/Email_marketing",
+            "relations": [
+                {
+                    "predicate": "PRODUCED_BY",
+                    "targetName": "MyOutreach",
+                    "targetId": "e_001"
+                }
+            ],
+            "hasChunks": [
+                {
+                    "chunkId": "c_021",
+                    "text": "By using our proprietary B2B contact database, enriched with job titles, firmographics, and tech stacks, we build campaign audiences that align with your Ideal Customer Profile. Then, we capture high-intent leads.",
+                    "sourceUrl": "https://www.my-outreach.com/b2b-email-marketing",
+                    "pageTitle": "B2B Email Marketing | Promotional Email Services",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:55Z",
+                    "relevanceScore": 0.95,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_022",
+                    "text": "We combine third-party and proprietary intent signals to uncover companies actively researching solutions like yours. Based on keyword trends, content consumption, and buyer journey behaviour, these insights enable us to time our outreach perfectly.",
+                    "sourceUrl": "https://www.my-outreach.com/b2b-email-marketing",
+                    "pageTitle": "B2B Email Marketing | Promotional Email Services",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:55Z",
+                    "relevanceScore": 0.92,
+                    "contentType": "definition",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_023",
+                    "text": "We track key metrics like open rates, click-through rates, and conversion rates to assess campaign performance and continually optimize strategies for better results. Our data analysis capabilities allow for in-depth customer segmentation and performance evaluation.",
+                    "sourceUrl": "https://www.my-outreach.com/b2b-email-marketing",
+                    "pageTitle": "B2B Email Marketing | Promotional Email Services",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:35:55Z",
+                    "relevanceScore": 0.88,
+                    "contentType": "procedure",
+                    "audienceType": "executive"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        },
+        {
+            "entityId": "e_009",
+            "@type": "Service",
+            "name": "Virtual Event Production",
+            "alternateName": "Virtual Events",
+            "description": "Virtual Event Production is a fully managed online event service offered by My Outreach, covering every stage from webinar planning and technical setup through live production, audience acquisition, and post-event lead reporting. My Outreach guarantees a target number of attendee registrations and delivers a vetted lead report with contact details and engagement insights within 24 hours of the event. The service also includes compliance with global privacy regulations such as GDPR and CCPA, full event recordings for repurposing, and post-event nurture support.",
+            "relations": [
+                {
+                    "predicate": "PRODUCED_BY",
+                    "targetName": "MyOutreach",
+                    "targetId": "e_001"
+                }
+            ],
+            "hasChunks": [
+                {
+                    "chunkId": "c_024",
+                    "text": "Virtual event production is the process of planning, executing, and managing events that take place entirely online. Virtual event production transforms traditional gatherings into engaging and interactive digital experiences, captivating and connecting with your audiences globally.",
+                    "sourceUrl": "https://www.my-outreach.com/virtual-events",
+                    "pageTitle": "Virtual Event Production Services for B2B Companies",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:36:22Z",
+                    "relevanceScore": 0.95,
+                    "contentType": "definition",
+                    "audienceType": "general"
+                },
+                {
+                    "chunkId": "c_025",
+                    "text": "We will agree on your target number of registrations together based on your ideal audience. Then, we guarantee to meet or exceed that number.",
+                    "sourceUrl": "https://www.my-outreach.com/virtual-events",
+                    "pageTitle": "Virtual Event Production Services for B2B Companies",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:36:22Z",
+                    "relevanceScore": 0.92,
+                    "contentType": "evidence",
+                    "audienceType": "executive"
+                },
+                {
+                    "chunkId": "c_026",
+                    "text": "Within 24 hours after your webinar, you'll receive the full event recording plus a vetted list of qualified leads, complete with contact details, and engagement insights to fuel your nurture efforts.",
+                    "sourceUrl": "https://www.my-outreach.com/virtual-events",
+                    "pageTitle": "Virtual Event Production Services for B2B Companies",
+                    "publisher": "My Outreach",
+                    "retrieved": "2026-11-19T10:36:22Z",
+                    "relevanceScore": 0.90,
+                    "contentType": "procedure",
+                    "audienceType": "executive"
+                }
+            ],
+            "maturityStatus": "established",
+            "audienceType": "executive"
+        }
+    ]
+}
